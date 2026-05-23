@@ -1,0 +1,7 @@
+{
+    "plogger": {
+        "output": "file",
+        "filePath": "tw.log",
+        "level": "DEBUG"
+    }
+}
