@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 import logging              # for built-in logging functionality
 import sys                  # for standard I/O
 

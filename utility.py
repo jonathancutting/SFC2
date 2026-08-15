@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 import os   #file system and terminal commands
 
 def clear_console():
